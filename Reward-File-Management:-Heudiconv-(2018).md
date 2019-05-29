@@ -1,6 +1,5 @@
 
 # Reward File Info and Heudiconv
-#### semi-tutorial & documentation of reward data management written by Anna Xu (10-10-2018)
 
 The REWARD dataset is a large dataset with various scan protocols collected over the course of a few years. The files can be in either `monstrum`, `chead`, or `XNAT`. The aim of this part of the preliminary process of revamping the REWARD dataset is to obtain information about the following:
   1. What files currently exist in `chead` that are not in `XNAT`?
@@ -82,6 +81,4 @@ I then use this heuristic file to create if-then statements for labeling differe
 
 ## Step 4: Running heudiconv and checking BIDS format
 
-TBD...
-
-Before going into this part, for the REWARD dataset, we will need to agree upon the heuristic.
+Run the script [https://github.com/PennBBL/reward2018/blob/master/scripts/heudiconv/runHeudiconv.sh](runHeudiconv.sh) which uses the heuristic python script [https://github.com/PennBBL/reward2018/blob/master/scripts/heudiconv/reward_heuristic.py](reward_heuristic.py) to format the directory structure into BIDS format.
