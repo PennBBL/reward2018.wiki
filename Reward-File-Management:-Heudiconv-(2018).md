@@ -81,4 +81,4 @@ I then use this heuristic file to create if-then statements for labeling differe
 
 ## Step 4: Running heudiconv and checking BIDS format
 
-Run the script [https://github.com/PennBBL/reward2018/blob/master/scripts/heudiconv/runHeudiconv.sh](runHeudiconv.sh) which uses the heuristic python script [https://github.com/PennBBL/reward2018/blob/master/scripts/heudiconv/reward_heuristic.py](reward_heuristic.py) to format the directory structure into BIDS format.
+Run the script <a href="https://github.com/PennBBL/reward2018/blob/master/scripts/heudiconv/runHeudiconv.sh">runHeudiconv.sh</a> which uses the heuristic python script <a href="https://github.com/PennBBL/reward2018/blob/master/scripts/heudiconv/reward_heuristic.py">reward_heuristic.py</a> to format the directory structure into BIDS format.
